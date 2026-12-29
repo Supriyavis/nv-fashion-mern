@@ -1,0 +1,15 @@
+{
+  "name": "nv-fashion-ecommerce",
+  "version": "3.0.0",
+  "description": "NV Fashion Full-Stack MERN E-Commerce Platform",
+  "scripts": {
+    "install:backend": "npm install --prefix backend",
+    "install:frontend": "npm install --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "test:backend": "npm test --prefix backend"
+  },
+  "license": "MIT"
+}
